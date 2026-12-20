@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="icon" type="image/png" href="/apple-touch-icon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- viewport-fit=cover enables safe-area-inset-* CSS env() vars for iPhone notch/Dynamic Island -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <!-- iOS PWA meta tags for app-like experience -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="MusiMoon" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="canonical" href="https://musimoon.site/" />
+
+    <!-- SEO Meta Tags -->
+    <title>MusiMoon – Nghe Nhạc Trực Tuyến Miễn Phí | Music Player &amp; Playlists</title>
+    <meta name="description" content="MusiMoon là ứng dụng nghe nhạc trực tuyến miễn phí. Tìm kiếm và phát hàng triệu bài hát từ YouTube, xem lời bài hát đồng bộ theo thời gian thực, tạo danh sách phát cá nhân, khám phá bảng xếp hạng âm nhạc toàn cầu." />
+    <meta name="keywords" content="nghe nhạc online miễn phí, music player, lời bài hát, playlist, youtube music, bảng xếp hạng nhạc, MusiMoon" />
+    <meta name="author" content="MusiMoon" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0D0B18" />
+
+    <!-- Open Graph (Social Media Sharing) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://musimoon.site/" />
+    <meta property="og:title" content="MusiMoon – Nghe Nhạc Trực Tuyến Miễn Phí" />
+    <meta property="og:description" content="Ứng dụng nghe nhạc trực tuyến miễn phí với bảng xếp hạng, tìm kiếm YouTube, lời bài hát đồng bộ và danh sách phát cá nhân." />
+    <meta property="og:image" content="https://musimoon.site/og-image.png" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:site_name" content="MusiMoon" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MusiMoon – Nghe Nhạc Trực Tuyến Miễn Phí" />
+    <meta name="twitter:description" content="Phát nhạc YouTube, lời bài hát đồng bộ, danh sách phát cá nhân – hoàn toàn miễn phí." />
+    <meta name="twitter:image" content="https://musimoon.site/og-image.png" />
+
+    <!-- JSON-LD Structured Data for Google -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "MusiMoon",
+      "url": "https://musimoon.site/",
+      "description": "Ứng dụng nghe nhạc trực tuyến miễn phí với bảng xếp hạng, tìm kiếm YouTube, lời bài hát đồng bộ và danh sách phát cá nhân.",
+      "applicationCategory": "MusicApplication",
+      "operatingSystem": "Web, iOS, Android",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Phát nhạc từ YouTube miễn phí",
+        "Lời bài hát đồng bộ thời gian thực",
+        "Tạo và quản lý danh sách phát",
+        "Bảng xếp hạng âm nhạc toàn cầu",
+        "Tìm kiếm bài hát nhanh chóng",
+        "Đồng bộ hóa thư viện nhạc qua đám mây"
+      ],
+      "screenshot": "https://musimoon.site/og-image.png",
+      "author": {
+        "@type": "Organization",
+        "name": "MusiMoon"
+      }
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1790694799124560"
+      crossorigin="anonymous"></script>
+    <script type="module" crossorigin src="/assets/index-D0yKmrph.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BMJoUast.css">
+  </head>
+  <body>
+    <div id="root">
+      <!-- Static SEO & Google AdSense Crawler Fallback Content (hidden by default to avoid visual flash, visible to crawlers) -->
+      <div id="seo-fallback-content" style="max-width: 800px; margin: 40px auto; padding: 20px; font-family: sans-serif; line-height: 1.6; color: #333; display: none;">
+        <header>
+          <h1>MusiMoon – Trình Phát Nhạc Trực Tuyến & Đồng Bộ Lời Bài Hát Miễn Phí</h1>
+          <p>MusiMoon là một ứng dụng nghe nhạc trực tuyến miễn phí và độc đáo dưới dạng Web Player và iOS App. Với MusiMoon, bạn có thể dễ dàng tiếp cận kho nhạc khổng lồ từ YouTube, xem lời bài hát đồng bộ thời gian thực (LRC lyrics), quản lý danh sách phát cá nhân và cập nhật các bảng xếp hạng âm nhạc hàng đầu trên toàn cầu.</p>
+        </header>
+
+        <hr style="border: 0; border-top: 1px solid #ccc; margin: 20px 0;" />
+
+        <section>
+          <h2>Tính Năng Nổi Bật Của MusiMoon</h2>
+          <ul>
+            <li>
+              <strong>Phát Nhạc Trực Tuyến YouTube:</strong> Kết nối trực tiếp với kho dữ liệu khổng lồ của YouTube để tìm kiếm và phát nhạc bất kỳ lúc nào. Không giới hạn số lượng bài hát, không cần trả phí.
+            </li>
+            <li>
+              <strong>Lời Bài Hát Đồng Bộ Thời Gian Thực:</strong> Hệ thống tự động phân tích và hiển thị lời bài hát dưới dạng karaoke cuộn tự động. Hỗ trợ tính năng chạm vào dòng lời để tua nhanh hoặc quay lại phân đoạn bài hát (Seek-on-Tap).
+            </li>
+            <li>
+              <strong>Bảng Xếp Hạng Âm Nhạc Toàn Cầu:</strong> Tích hợp dữ liệu Apple Music Charts để cập nhật Top 100 bài hát thịnh hành nhất của hơn 100 quốc gia theo thời gian thực.
+            </li>
+            <li>
+              <strong>Quản Lý Danh Sách Phát (Playlists):</strong> Tạo, chỉnh sửa và sắp xếp các playlist yêu thích không giới hạn. Tự động hiển thị ảnh bìa thông minh dựa trên bài hát đầu tiên trong danh sách.
+            </li>
+            <li>
+              <strong>Đồng Bộ Hóa Đám Mây:</strong> Tích hợp dịch vụ đám mây an toàn giúp bạn lưu trữ và đồng bộ hóa danh sách phát, bài hát yêu thích và lịch sử nghe nhạc qua tài khoản Supabase giữa trình duyệt web và ứng dụng iOS.
+            </li>
+            <li>
+              <strong>Hẹn Giờ Tự Động Tắt Nhạc:</strong> Bộ hẹn giờ ngủ (Sleep Timer) thông minh hỗ trợ tự động dừng nhạc sau 15, 30, 45, hoặc 60 phút, giúp tiết kiệm pin khi nghe nhạc ban đêm.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Hướng Dẫn Sử Dụng Nhanh</h2>
+          <ol>
+            <li><strong>Tìm kiếm:</strong> Nhập từ khóa tên bài hát, ca sĩ hoặc album vào ô tìm kiếm toàn cục ở đầu trang hoặc thanh tìm kiếm chính để tìm nhạc nhanh chóng.</li>
+            <li><strong>Thưởng thức:</strong> Bấm vào bài hát bất kỳ để bắt đầu phát luồng âm thanh native mượt mà hoặc chuyển đổi sang xem video ca nhạc (MV) chính thức nếu muốn.</li>
+            <li><strong>Tạo thư viện:</strong> Đăng nhập tài khoản để thả tim lưu bài hát yêu thích hoặc thêm bài hát vào các playlist riêng của bạn.</li>
+          </ol>
+        </section>
+
+        <section>
+          <h2>Câu Hỏi Thường Gặp (FAQs)</h2>
+          <div>
+            <h3>1. MusiMoon có thu phí người dùng không?</h3>
+            <p>MusiMoon hoàn toàn miễn phí và không yêu cầu bất kỳ gói đăng ký trả tiền nào. Chúng tôi duy trì dịch vụ nhờ các quảng cáo không xâm phạm trên trang web.</p>
+          </div>
+          <div>
+            <h3>2. Bản quyền âm nhạc được xử lý như thế nào?</h3>
+            <p>Tất cả các luồng âm thanh và video đều được truyền tải trực tiếp từ các dịch vụ chính thức của YouTube API. Chúng tôi không lưu trữ, phân phối lại hoặc sao chép bất kỳ tệp nhạc có bản quyền nào trên máy chủ của mình.</p>
+          </div>
+          <div>
+            <h3>3. Tôi có thể tìm thấy lời bài hát tiếng Việt không?</h3>
+            <p>Có, MusiMoon tích hợp các nguồn API dữ liệu lời bài hát phong phú bao gồm LRCLIB và ZingMP3, cung cấp lời nhạc đầy đủ cho cả các bài hát tiếng Việt (V-Pop) lẫn nhạc quốc tế.</p>
+          </div>
+        </section>
+
+        <hr style="border: 0; border-top: 1px solid #ccc; margin: 30px 0;" />
+
+        <header>
+          <h1>MusiMoon – Free Online Music Streamer & Synced Lyrics Player</h1>
+          <p>MusiMoon is a unique, free online music streaming platform available as a Web Player and iOS App. With MusiMoon, you can instantly search and stream from YouTube's massive catalog, view real-time scrolling karaoke lyrics (LRC), manage personalized music libraries, and check global music charts.</p>
+        </header>
+
+        <section>
+          <h2>Key Features of MusiMoon</h2>
+          <ul>
+            <li><strong>YouTube Streaming:</strong> Connects directly to YouTube's database for music search. Unlimited playback at zero cost.</li>
+            <li><strong>Real-Time Synced Lyrics:</strong> Scrolling karaoke-style lyrics synced to playback. Supports tapping on lines to seek music.</li>
+            <li><strong>Global Charts:</strong> Powered by Apple Music feed to serve Top 100 lists for over 100 countries in real-time.</li>
+            <li><strong>Playlists & Library:</strong> Heart tracks, compile playlists, and sync them seamlessly to the cloud.</li>
+            <li><strong>Cloud Syncing:</strong> Back up and sync playlists and history tracks via Supabase across iOS and web browsers.</li>
+            <li><strong>Sleep Timer:</strong> Auto-pauses music after 15, 30, 45, or 60 minutes to save battery power.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Privacy & Policies</h2>
+          <p>To learn more about our guidelines, check the following resources:</p>
+          <ul>
+            <li><a href="/musimoon/about.html">About MusiMoon</a></li>
+            <li><a href="/musimoon/privacy.html">Privacy Policy</a></li>
+            <li><a href="/musimoon/terms.html">Terms of Service</a></li>
+            <li>Contact: <a href="mailto:support@moonray.store">support@moonray.store</a></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <noscript>
+      <div id="noscript-fallback-content" style="max-width: 800px; margin: 40px auto; padding: 20px; font-family: sans-serif; line-height: 1.6; color: #333;">
+        <h1>MusiMoon – Trình Phát Nhạc Trực Tuyến & Đồng Bộ Lời Bài Hát Miễn Phí</h1>
+        <p>MusiMoon là một ứng dụng nghe nhạc trực tuyến miễn phí và độc đáo dưới dạng Web Player và iOS App. Với MusiMoon, bạn có thể dễ dàng tiếp cận kho nhạc khổng lồ từ YouTube, xem lời bài hát đồng bộ thời gian thực (LRC lyrics), quản lý danh sách phát cá nhân và cập nhật các bảng xếp hạng âm nhạc hàng đầu trên toàn cầu.</p>
+        <h2>Tính Năng Nổi Bật Của MusiMoon</h2>
+        <ul>
+          <li>Phát Nhạc Trực Tuyến YouTube miễn phí.</li>
+          <li>Lời Bài Hát Đồng Bộ Thời Gian Thực.</li>
+          <li>Bảng Xếp Hạng Âm Nhạc Toàn Cầu.</li>
+          <li>Quản Lý Danh Sách Phát (Playlists) cá nhân.</li>
+          <li>Đồng Bộ Hóa Đám Mây giữa iOS và Web.</li>
+          <li>Hẹn Giờ Tự Động Tắt Nhạc.</li>
+        </ul>
+        <h2>Chính Sách & Liên Hệ</h2>
+        <ul>
+          <li><a href="/musimoon/about.html">Giới Thiệu Về Chúng Tôi (About MusiMoon)</a></li>
+          <li><a href="/musimoon/privacy.html">Chính Sách Quyền Riêng Tư (Privacy Policy)</a></li>
+          <li><a href="/musimoon/terms.html">Điều Khoản Sử Dụng (Terms of Service)</a></li>
+          <li>Liên hệ hỗ trợ: support@moonray.store</li>
+        </ul>
+        <hr/>
+        <h1>MusiMoon – Free Online Music Streamer & Synced Lyrics Player</h1>
+        <p>MusiMoon is a unique, free online music streaming platform available as a Web Player and iOS App. With MusiMoon, you can instantly search and stream from YouTube's massive catalog, view real-time scrolling karaoke lyrics (LRC), manage personalized music libraries, and check global music charts.</p>
+        <h2>Key Features of MusiMoon</h2>
+        <ul>
+          <li>YouTube Streaming at zero cost.</li>
+          <li>Real-Time Synced Lyrics.</li>
+          <li>Global Charts in real-time.</li>
+          <li>Playlists & Library sync.</li>
+          <li>Cloud Syncing via Supabase.</li>
+          <li>Sleep Timer battery saving.</li>
+        </ul>
+      </div>
+    </noscript>
+
+  </body>
+</html>
