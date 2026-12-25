@@ -491,6 +491,16 @@ button {
   flex-direction: column;
 }
 
+.project__thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  margin-bottom: 14px;
+  background: var(--surface-2);
+}
+
 .project__top {
   display: flex;
   justify-content: space-between;
